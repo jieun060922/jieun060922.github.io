@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>박지은 · 자기소개서</title>
+<link rel="preconnect" href="https://fastly.jsdelivr.net">
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --sky:#FCFDFF;         /* near-white with a faint blue tint */
+    --sky-2:#F4F8FC;
+    --ink:#33414D;
+    --ink-soft:#5F6E7A;
+    --accent:#C97B5E;      /* warm terracotta accent */
+    --accent-soft:#E8B79F;
+    --blue:#6EA3CC;        /* soft sky accent */
+    --card:#FFFFFF;
+    --line:#D5E5F1;
+    --shadow:0 14px 40px rgba(70,110,150,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Pretendard","Pretendard Variable",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    color:var(--ink);
+    background:var(--sky);
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    background:var(--sky);
+    padding:104px 0 92px;
+    overflow:hidden;
+  }
+  .hero .wrap{position:relative}
+  .eyebrow{
+    display:inline-block;
+    font-size:14px;letter-spacing:.14em;
+    color:var(--accent);font-weight:600;
+    padding:7px 16px;border:1px solid var(--accent-soft);
+    border-radius:999px;background:rgba(255,255,255,.6);
+    margin-bottom:26px;
+  }
+  .hero h1{
+    font-size:clamp(44px,8vw,72px);
+    font-weight:800;letter-spacing:-.02em;line-height:1.1;
+    margin-bottom:14px;
+  }
+  .hero .sub{
+    font-size:clamp(16px,2.4vw,19px);
+    color:var(--ink-soft);font-weight:500;margin-bottom:34px;
+  }
+  .tagline{
+    position:relative;
+    font-size:clamp(19px,3vw,24px);
+    font-weight:600;line-height:1.6;color:var(--ink);
+    max-width:600px;padding-left:22px;
+    border-left:4px solid var(--accent);
+  }
+  .chips{margin-top:38px;display:flex;flex-wrap:wrap;gap:10px}
+  .chip{
+    font-size:14.5px;font-weight:600;color:var(--ink-soft);
+    background:var(--card);border:1px solid var(--line);
+    padding:9px 17px;border-radius:999px;box-shadow:0 3px 10px rgba(70,110,150,.06);
+  }
+  .chip b{color:var(--accent)}
+
+  /* ---------- CONTENT (uniform cards) ---------- */
+  main{padding:70px 0 40px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:1fr;gap:24px}
+  .card-sec{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    padding:36px 34px;
+    height:100%;
+    display:flex;flex-direction:column;justify-content:flex-start;
+  }
+  .kicker{
+    font-size:13px;letter-spacing:.16em;font-weight:700;
+    color:var(--blue);text-transform:uppercase;margin-bottom:12px;
+  }
+  h2{
+    font-size:clamp(23px,4.2vw,29px);
+    font-weight:800;letter-spacing:-.01em;line-height:1.35;
+    margin-bottom:20px;
+  }
+  h2::after{
+    content:"";display:block;width:44px;height:3px;
+    background:var(--accent-soft);border-radius:3px;margin-top:14px;
+  }
+  p{font-size:16.5px;color:var(--ink);margin-bottom:16px}
+  p:last-child{margin-bottom:0}
+  .lead{font-size:17.5px}
+  .highlight{
+    border-left:4px solid var(--accent);
+    background:linear-gradient(90deg,rgba(201,123,94,.06),rgba(201,123,94,0));
+    padding:14px 20px;border-radius:0 12px 12px 0;margin:6px 0 16px;
+  }
+  .highlight p{margin:0}
+  .highlight .mark{color:var(--accent);font-weight:700}
+
+  /* ---------- CLOSING ---------- */
+  .closing{
+    background:var(--sky);
+    padding:72px 0 60px;text-align:center;
+  }
+  .closing .q{
+    font-size:clamp(20px,3.4vw,26px);font-weight:700;line-height:1.6;
+    max-width:600px;margin:0 auto 18px;
+  }
+  .closing .name{color:var(--accent)}
+  .closing .role{color:var(--ink-soft);font-size:16px;font-weight:500}
+  footer{padding:30px 0;text-align:center;color:var(--ink-soft);font-size:13.5px;background:var(--sky)}
+
+  .card-sec,.hero .wrap>*{opacity:0;transform:translateY(18px);animation:rise .8s ease forwards}
+  .hero .eyebrow{animation-delay:.05s}
+  .hero h1{animation-delay:.12s}
+  .hero .sub{animation-delay:.2s}
+  .hero .tagline{animation-delay:.28s}
+  .hero .chips{animation-delay:.36s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+
+  @media(max-width:640px){
+    .hero{padding:78px 0 66px}
+    main{padding:52px 0 30px}
+    .grid{grid-template-columns:1fr;grid-auto-rows:auto;gap:20px}
+    .card-sec{padding:30px 24px;height:auto}
+  }
+</style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap">
+      <span class="eyebrow">SELF-INTRODUCTION</span>
+      <h1>박지은</h1>
+      <p class="sub">기독간호대학교 간호학과</p>
+      <p class="tagline">작은 실수 하나도 놓치지 않는,<br>환자의 안전을 가장 먼저 생각하는 간호사가 되겠습니다.</p>
+      <div class="chips">
+        <span class="chip"><b>·</b> 섬세함</span>
+        <span class="chip"><b>·</b> 환자 안전 의식</span>
+        <span class="chip"><b>·</b> 배려하는 마음</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+
+      <section class="card-sec">
+        <p class="kicker">동기</p>
+        <h2>사람을 살리는 일에 마음을 두다</h2>
+        <p class="lead">간호사를 꿈꾸게 된 것은 '사람을 돌보는 일'이 가진 무게를 알게 되면서였습니다. 몸이 아플 때 곁을 지켜 준 한 사람의 손길이 얼마나 큰 위로가 되는지를 경험한 뒤로, 저는 누군가에게 그런 사람이 되고 싶었습니다.</p>
+        <p>기독간호대학교에서 공부하며 배운 것은 단순한 지식과 술기만이 아니었습니다. 생명을 존중하고 낮은 자리에서 섬기는 마음, 환자 한 사람을 끝까지 책임지는 태도가 진짜 간호의 시작이라는 것을 배웠습니다. 이 가치관은 앞으로 제가 어떤 상황에서도 흔들리지 않는 간호를 하게 하는 뿌리가 될 것입니다.</p>
+      </section>
+
+      <section class="card-sec">
+        <p class="kicker">강점</p>
+        <h2>섬세함이 곧 환자의 안전입니다</h2>
+        <p>저를 가장 잘 설명하는 단어는 '섬세함'입니다. 저는 무슨 일이든 대충 넘기지 못하는 성격입니다. 학과 공부를 할 때에도 개념 하나를 어설프게 아는 것이 싫어, 이해가 될 때까지 반복해서 정리하고 확인하는 습관을 들여 왔습니다. 처음에는 남들보다 시간이 더 걸리는 것 같아 답답하기도 했지만, 간호를 배우면서 이 성격이 얼마나 중요한 강점인지 깨달았습니다.</p>
+        <div class="highlight">
+          <p><span class="mark">간호에서 작은 실수는 곧 환자의 안전과 직결됩니다.</span> 투약 하나, 활력징후 기록 하나, 손위생 한 번을 소홀히 하지 않는 태도가 환자의 생명을 지킵니다. 저는 늘 한 번 더 확인하고, 원칙을 지키는 것을 당연하게 여깁니다.</p>
+        </div>
+        <p>확인하고 또 확인하는 저의 습관이, 환자에게는 가장 든든한 안전장치가 되리라 믿습니다.</p>
+      </section>
+
+      <section class="card-sec">
+        <p class="kicker">성장</p>
+        <h2>배움을 멈추지 않는 간호사가 되겠습니다</h2>
+        <p>제가 상급종합병원·대학병원을 목표로 하는 이유는 분명합니다. 다양한 중증 환자를 만나고 체계적인 교육 속에서 성장할 수 있는 곳이기 때문입니다. 빠르게 변화하는 의료 현장에서 좋은 간호사는 결국 '끊임없이 배우는 간호사'라고 생각합니다.</p>
+        <p>저는 학생 간호사로서의 배움에 만족하지 않고, 현장에서 마주하는 모든 순간을 배움의 기회로 삼겠습니다. 선배 간호사와 동료에게 겸손히 배우고, 새로운 지침과 술기를 익히는 데 게으르지 않겠습니다.</p>
+      </section>
+
+      <section class="card-sec">
+        <p class="kicker">포부</p>
+        <h2>신뢰받는 한 사람이 되겠습니다</h2>
+        <p>간호사에게 가장 큰 자산은 신뢰라고 생각합니다. 환자가 안심하고 몸을 맡길 수 있고, 동료가 믿고 함께 일할 수 있는 사람이 되고 싶습니다. 섬세함과 안전 의식, 그리고 사람을 향한 따뜻한 배려를 잃지 않는다면 그 신뢰는 자연스럽게 쌓일 것이라 믿습니다.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <section class="closing">
+    <div class="wrap">
+      <p class="q">환자의 회복을 진심으로 기뻐하고,<br>맡은 자리에서 끝까지 책임지는 간호사가 되겠습니다.</p>
+      <p class="role"><span class="name">박지은</span> · 기독간호대학교 간호학과</p>
+    </div>
+  </section>
+
+  <footer>© 2026 박지은 · 자기소개서</footer>
+
+</body>
+</html>
